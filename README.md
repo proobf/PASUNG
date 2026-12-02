@@ -14,7 +14,7 @@ PASUNG: Behind the Shackle — A PS2-style retro psychological horror game set i
 
 **Arif**, a factory and administrative worker living away from home in Jakarta, receives an urgent phone call from his village head (*Pak RT*) in **Madiun, East Java**—his mother is critically ill. 
 
-Returning to his quiet, fog-shrouded ancestral home after his mother's passing, Arif intends to clean up the house and settle family affairs over the course of **seven days**. However, upon discovering an empty, broken wooden stock (*pasung*) with dried bloodstains inside a locked backyard shack, routine chores spiral into a psychological nightmare. As the days pass, shifting furniture, muddy footprints, cryptic phone calls, and whispers behind the walls force Arif to confront a buried family secret he ran away from years ago.
+Returning to his quiet, fog shrouded ancestral home after his mother's passing, Arif intends to clean up the house and settle family affairs over the course of **seven days**. However, upon discovering an empty, broken wooden stock (*pasung*) with dried bloodstains inside a locked backyard shack, routine chores spiral into a psychological nightmare. As the days pass, shifting furniture, muddy footprints, cryptic phone calls, and whispers behind the walls force Arif to confront a buried family secret he ran away from years ago.
 
 ---
 
